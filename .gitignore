@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+# Fetched + checksum-verified by settings.gradle.kts
+third_party/maven/**/*.aar

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_name">Wisprflow Voice</string>
+    <string name="ime_subtype">Voice dictation</string>
+</resources>

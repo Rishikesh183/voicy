@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Never back up encrypted secrets (their Keystore key can't be restored),
+     downloaded models (large, re-downloadable) or dictation history (private). -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="secrets.xml" />
+        <exclude domain="file" path="models" />
+        <exclude domain="database" path="history.db" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="secrets.xml" />
+        <exclude domain="file" path="models" />
+    </device-transfer>
+</data-extraction-rules>
